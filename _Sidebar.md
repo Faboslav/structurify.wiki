@@ -8,3 +8,9 @@
 * [How to use the mod on **Fabric**](how-to-use-the-mod-on-fabric)
 * [How to use the mod on **NeoForge**](how-to-use-the-mod-on-neoforge)
 * [How to use the mod on **Forge**](how-to-use-the-mod-on-forge)
+
+# Basic Configuration
+* To be defined
+
+# Advanced Configuration
+* To be defined
