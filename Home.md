@@ -10,6 +10,6 @@
 Structurify is a configuration mod that makes configuring everything related to structures very easy and accessible, eliminating the hassle of creating multiple datapacks.
 
 # Get Started
-* Fabric
-* Forge
-* NeoForge
+* [[How to use the mod on Fabric]]
+* [[How to use the mod on NeoForge]]
+* [[How to use the mod on Forge]]
