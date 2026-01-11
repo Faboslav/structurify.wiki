@@ -4,5 +4,7 @@
 </a>
 </p>
 
-# Basics
-* [[How to use]]
+# Getting Started
+* [How to use the mod on **Fabric**](how-to-use-the-mod-on-fabric)
+* [How to use the mod on **NeoForge**](how-to-use-the-mod-on-neoforge)
+* [How to use the mod on **Forge**](how-to-use-the-mod-on-forge)
