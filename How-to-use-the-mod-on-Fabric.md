@@ -6,3 +6,10 @@ In the main minecraft menu click on the "Mods" button
 <p align="center">
 <img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/setup/fabric/main_menu.webp" title="Minecraft main menu" alt="Minecraft main menu" width="90%">
 </p>
+
+## Step 2:
+In the mod menu find Structurify mod in the mod list and then in the top right corner of the screen click on the small button, to access the Structurify config screen
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/setup/fabric/mod_menu.webp" title="Mod Menu list" alt="Mod Menu list" width="90%">
+</p>
