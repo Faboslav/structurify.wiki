@@ -6,7 +6,7 @@ In the main minecraft menu click on the "Mods" button
 </p>
 
 ## Step 2:
-In the mod list, find Structurify. Then click the small config button in the bottom-left corner.
+In the mod list, find Structurify. Then click the config button in the bottom-left corner.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/setup/neoforge/mod_list.webp" title="Mod Menu list" alt="Mod Menu list">
