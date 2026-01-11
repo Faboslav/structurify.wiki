@@ -13,3 +13,9 @@ In the mod menu find Structurify mod in the mod list and then in the top right c
 <p align="center">
 <img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/setup/fabric/mod_menu.webp" title="Mod Menu list" alt="Mod Menu list">
 </p>
+
+## Step 3:
+You should see now the first Structurify config screen
+<p align="center">
+<img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/setup/config_screen.webp" title="First Structurify config screen" alt="First Structurify config screen">
+</p>
