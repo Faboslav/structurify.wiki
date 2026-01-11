@@ -7,7 +7,7 @@
 
 ***
 
-Structurify is a configuration mod that makes configuring everything related to structures very easy and accessible, eliminating the hassle of creating multiple datapacks.
+Structurify is a configuration mod that makes configuring everything related to structures very easy and accessible, eliminating the hassle of creating multiple datapacks. You can download Structurify from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurify) or [Modrinth](https://modrinth.com/mod/structurify)
 
 # Getting Started
 * [How to use the mod on **Fabric**](how-to-use-the-mod-on-fabric)
