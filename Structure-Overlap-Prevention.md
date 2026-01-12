@@ -9,6 +9,7 @@ In the following images, the first image shows structure generation without over
 <img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_with_overlap_prevention.webp">
 </a>
 <br>
+<br>
 
 ## Enabling the overlap prevention
 You can enable overlap prevention on the structure settings screen
@@ -21,9 +22,13 @@ You can enable overlap prevention on the structure settings screen
 ## Excluding all namespace structures from overlap prevention
 You can exclude all structures within a specific namespace from overlap prevention using the namespace settings.
 
+<p align="center">
 <img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/namespace_overlap_prevention_exclude.webp" title="Exclude namespace from Overlap Prevention" alt="Exclude namespace from Overlap Prevention">
+</p>
 <br>
 
 ## Excluding specific structure from overlap prevention
 You can exclude a specific structure from overlap prevention using the structure’s settings.
+<p align="center">
 <img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/structure_overlap_prevention_exclude.webp" title="Exclude structure from Overlap Prevention" alt="Enabling Overlap Prevention">
+</p>
