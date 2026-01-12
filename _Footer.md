@@ -4,7 +4,8 @@ If you would like to support the development of Structurify, you can do so on
 <a href="https://ko-fi.com/faboslav">Ko-fi</a>.
 </p>
 <p align="center">
+Need a Minecraft server? Get 25% OFF with Bisect Hosting. Use code Faboslav at checkout.  
 <a href="https://bisecthosting.com/Faboslav">
-    <img src="https://www.bisecthosting.com/partners/custom-banners/63b7dbc7-42c4-4994-a1a9-0d29aa003316.webp" title="Need a server?" alt="Need a server?">
+    <img src="https://www.bisecthosting.com/partners/custom-banners/63b7dbc7-42c4-4994-a1a9-0d29aa003316.webp" title="Need a minecraft server?" alt="Need a minecraft server?">
 </a>
 </p>
