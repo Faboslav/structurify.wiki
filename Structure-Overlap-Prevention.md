@@ -4,13 +4,11 @@ When enabled, generation is skipped if a new structure would overlap with an exi
 
 In the following images, the first image shows structure generation without overlap prevention enabled, while the second image shows structure generation with overlap prevention enabled.
 
-<p align="center">
 <a href="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_without_overlap_prevention.webp">
-<img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_without_overlap_prevention.webp" min-width="100%" width="605px"></a>
+<img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_without_overlap_prevention.webp"></a>
 <a href="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_with_overlap_prevention.webp">
-<img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_with_overlap_prevention.webp" min-width="100%" width="605px">
+<img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_with_overlap_prevention.webp">
 </a>
-</p>
 <br>
 
 ## Enabling the overlap prevention
