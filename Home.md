@@ -25,3 +25,12 @@ Structurify is a configuration mod that makes configuring everything related to 
 
 # Advanced Configuration
 * To be defined
+
+# Best Practices
+* To be defined
+
+# Commands
+* To be defined
+
+# Debugging
+* To be defined
