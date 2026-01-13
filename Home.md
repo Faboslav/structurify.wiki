@@ -17,9 +17,10 @@ Structurify is a configuration mod that makes configuring everything related to 
 # Basic Configuration
 * Structures
   * Global settings
+    * [Distance from world center](structure-distance-from-world-center)
     * [Overlap prevention](structure-overlap-prevention)
-    * Flatness check
-    * Biome check
+    * [Flatness check](structure-flatness-check)
+    * [Biome check](structure-biome-check)
   * Structure namespace settings
   * Specific structure settings
 
