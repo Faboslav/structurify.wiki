@@ -1,5 +1,6 @@
 Overlap prevention ensures that structures never generate on top of each other.
-When enabled, generation is skipped if a new structure would overlap with an existing one. Overlap prevention applies globally to all structures by default, but specific namespaces or individual structures can be excluded.
+When enabled, generation is skipped if a new structure would overlap with an existing one.
+By default, it applies globally to all structures, but specific namespaces or individual structures can be excluded.
 
 In the following images, the first image shows structure generation without overlap prevention enabled, while the second image shows structure generation with overlap prevention enabled.
 
