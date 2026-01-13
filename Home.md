@@ -23,6 +23,10 @@ Structurify is a configuration mod that makes configuring everything related to 
     * [Biome check](structure-biome-check)
   * Structure namespace settings
   * Specific structure settings
+* Structure Sets
+  * Global settings
+    * Spacing and Separation modifier
+  * Structure set settings
 
 # Advanced Configuration
 * To be defined
