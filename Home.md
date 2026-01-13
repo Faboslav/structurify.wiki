@@ -26,7 +26,7 @@ Structurify is a configuration mod that makes configuring everything related to 
 * [Structure sets settings](structure-sets-settings)
   * Global settings
     * Spacing and Separation modifier
-  * Structure set settings
+  * Structure sets
     * [Salt](structure-set-salt)
     * Frequency
     * Spacing and Separation
