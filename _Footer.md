@@ -5,7 +5,7 @@ If you would like to support the development of Structurify, you can do so on
 </p>
 
 <p align="center">
-Need a Minecraft server? Get 25% OFF with Bisect Hosting. Use code <strong><a href="https://bisecthosting.com/Faboslav">Faboslav</a></strong> at checkout.  
+Need a Minecraft server? Get <strong>25% OFF</strong> with <strong>Bisect Hosting</strong>. Use code <strong><a href="https://bisecthosting.com/Faboslav">Faboslav</a></strong> at checkout.  
 </p>
 
 <p align="center">
