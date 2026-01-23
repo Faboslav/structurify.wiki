@@ -15,7 +15,7 @@ Structurify is a configuration mod that makes configuring everything related to 
 * [How to use the mod on **Forge**](how-to-use-the-mod-on-forge)
 
 # Basic Configuration
-* Structures
+* [Structures settings](structures-settings)
   * Global settings
     * [Distance from world center](structure-distance-from-world-center)
     * [Overlap prevention](structure-overlap-prevention)
