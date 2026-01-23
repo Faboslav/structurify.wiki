@@ -5,7 +5,7 @@ Frequency represents the probability that a structure will attempt to generate w
 You can change this value in the [Structure sets settings](https://github.com/Faboslav/structurify/wiki/structure-sets-settings).
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structure_sets/salt/structure_set_settings.webp">
+<a href="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structure_sets/structure_set_settings.webp">
 <img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structure_sets/structure_set_settings.webp" title="Structure Set settings" alt="Structure Set settings"></a>
 </p>
 
