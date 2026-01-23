@@ -1,8 +1,12 @@
-Salt is a number that is used as a seed for the random generator to provide a unique scatter pattern.
+Salt is a number used as a seed for the random generator, which controls how structures are scattered in the world.
+
+You can change this value in the [Structure sets settings](https://github.com/Faboslav/structurify/wiki/structure-sets-settings).
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structure_sets/structure_set_settings.webp" title="Structure Set settings" alt="Structure Set settings">
 </p>
+
+The images below demonstrate how different salt values result in different structure layouts.
 
 <table width="100%" cellspacing="0" cellpadding="0" border="0">
 <tr>
