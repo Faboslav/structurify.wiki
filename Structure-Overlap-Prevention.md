@@ -3,15 +3,33 @@ When enabled, generation is skipped if a new structure would overlap with an exi
 
 By default, it applies globally to all structures, but specific namespaces or individual structures can be excluded.
 
-In the following images, the first image shows structure generation without overlap prevention enabled, while the second image shows structure generation with overlap prevention enabled.
+The images below demonstrate how structure overlap prevention works.
 
-<p align="center">
+<table width="100%" cellspacing="0" cellpadding="0" border="0">
+<tr>
+<td width="50%" align="center" valign="top">
+<strong>Structure generation without overlap prevention</strong><br><br>
 <a href="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_without_overlap_prevention.webp">
-<img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_without_overlap_prevention.webp"></a>
-<a href="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_with_overlap_prevention.webp">
-<img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_with_overlap_prevention.webp">
+<img
+src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_without_overlap_prevention.webp"
+alt="Original structure set settings"
+title="Original structure set settings"
+width="100%">
 </a>
-</p>
+</td>
+
+<td width="50%" align="center" valign="top">
+<strong>Structure generation with overlap prevention</strong><br><br>
+<a href="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_with_overlap_prevention.webp">
+<img
+src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/generation_with_overlap_prevention.webp"
+alt="Modified structure set settings"
+title="Modified structure set settings"
+width="100%">
+</a>
+</td>
+</tr>
+</table>
 <br>
 
 ## Enabling the overlap prevention
