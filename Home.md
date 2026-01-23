@@ -38,7 +38,7 @@ Structurify is a configuration mod that makes configuring everything related to 
 * To be defined
 
 # Commands
-* To be defined
+* [Commands](commands)
 
 # Debugging
 * To be defined
