@@ -1,4 +1,4 @@
-Salt is a number used as a seed for the random generator, which controls how structures are scattered in the world.
+Salt is a number used as a seed for the random generator, which controls how structures are scattered in the world, each structure set should have an unique salt.
 
 You can change this value in the [Structure sets settings](https://github.com/Faboslav/structurify/wiki/structure-sets-settings).
 
