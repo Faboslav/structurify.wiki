@@ -1,6 +1,6 @@
 ## Settings
 
-Frequency represents the probability that a structure will attempt to generate when all other conditions are met.
+Frequency is the likelihood of a structure attempting to generate when all other conditions are met.
 
 You can change this value in the [Structure sets settings](https://github.com/Faboslav/structurify/wiki/structure-sets-settings).
 
