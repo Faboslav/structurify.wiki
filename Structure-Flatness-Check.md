@@ -32,7 +32,7 @@ width="100%">
 <br>
 
 ## Enabling the flatness check
-You can enable overlap prevention on the structure settings screen.
+You can enable overlap prevention on the [structure settings screen](structures-settings).
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/Faboslav/structurify/refs/heads/master/.github/assets/images/wiki/structures/overlap_prevention/overlap_prevention.webp" title="Enabling Overlap Prevention" alt="Enabling Overlap Prevention">
