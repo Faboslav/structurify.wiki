@@ -14,6 +14,7 @@ Structurify is a configuration mod that makes configuring everything related to 
 * [How to use the mod on **NeoForge**](how-to-use-the-mod-on-neoforge)
 * [How to use the mod on **Forge**](how-to-use-the-mod-on-forge)
 * [How to sync settings to the server](how-to-sync-settings-to-server)
+* [Structurify configuration guide](structurify-configuration-guide)
 
 # Basic Configuration
 * [Structures settings](structures-settings)
@@ -23,24 +24,36 @@ Structurify is a configuration mod that makes configuring everything related to 
     * [Overlap prevention](structure-overlap-prevention)
     * [Flatness check](structure-flatness-check)
     * [Biome check](structure-biome-check)
-  * Structure namespace settings
-  * Specific structure settings
+  * [Structure namespace settings](structure-namespace-settings)
+  * [Specific structure settings](specific-structure-settings)
+    * [Biomes](structure-biomes)
+    * [Generation step](structure-generation-step)
+    * [Terrain adaptation](structure-terrain-adaptation)
+    * [Jigsaw settings](structure-jigsaw-settings)
+    * [Template pools settings](structure-template-pools-settings)
 * [Structure sets settings](structure-sets-settings)
   * Global settings
-    * Spacing and Separation modifier
+    * [Spacing and Separation modifier](structure-set-spacing-and-separation-modifier)
   * Structure sets
+    * [Disable structure set](structure-set-disable)
     * [Salt](structure-set-salt)
     * [Frequency](structure-set-frequency)
     * [Spacing and Separation](structure-set-spacing-and-separation)
+    * [Placement attempts](structure-set-placement-attempts)
+    * [Structure weights](structure-set-structure-weights)
 
 # Advanced Configuration
-* To be defined
+* [How structure checks work](how-structure-checks-work)
+* [Configuration file](configuration-file)
+* [Configuration backups](configuration-backups)
+* [Mod compatibility](mod-compatibility)
 
 # Best Practices
-* To be defined
+* [Best practices](best-practices)
 
 # Commands
 * [Commands](commands)
 
 # Debugging
-* To be defined
+* [Debugging](debugging)
+* [Troubleshooting](troubleshooting)
