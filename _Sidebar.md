@@ -15,7 +15,7 @@
 
 # Basic Configuration
 * [Structures settings](structures-settings)
-  * [Global settings](global-settings)
+  * [Global settings](structure-global-settings)
     * [Disable all structures](structure-disable-all-structures)
     * [Min/Max Distance from world center](structure-distance-from-world-center)
     * [Overlap prevention](structure-overlap-prevention)
