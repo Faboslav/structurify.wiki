@@ -3,6 +3,13 @@ When enabled, generation is skipped if a new structure would overlap with an exi
 
 By default, it applies globally to all structures, but specific namespaces or individual structures can be excluded.
 
+## Settings
+
+* **Globally prevents structure overlap**: When enabled all structures will be prevented from overlapping each other.
+* **Padding (in chunks)**: The number of extra chunks claimed around every structure's bounding box for overlap prevention. Set to 0 to disable padding. With the padding of 2, there will be at least 2 chunks of free space between the structures.
+* **Exclude from overlap prevention**: Whenever to exclude the namespace or structure from the global overlap prevention. Available in the namespace and specific structure settings.
+* **Override global settings**: Whenever to override the padding from the global or namespace settings with the specific padding of the namespace or structure.
+
 The images below demonstrate how structure overlap prevention works.
 
 <table width="100%" cellspacing="0" cellpadding="0" border="0">
