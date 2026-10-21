@@ -52,5 +52,4 @@
 * [Commands](commands)
 
 # Debugging
-* [Debugging](debugging)
 * [Troubleshooting](troubleshooting)
