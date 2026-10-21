@@ -14,7 +14,7 @@ Structurify is a configuration mod that makes configuring everything related to 
 * [How to use the mod on **NeoForge**](how-to-use-the-mod-on-neoforge)
 * [How to use the mod on **Forge**](how-to-use-the-mod-on-forge)
 * [How to sync settings to the server](how-to-sync-settings-to-server)
-* [Structurify configuration guide](structurify-configuration-guide)
+* [Structurify configuration guide](configuration-guide)
 
 # Basic Configuration
 * [Structures settings](structures-settings)
