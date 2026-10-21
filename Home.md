@@ -55,5 +55,4 @@ Structurify is a configuration mod that makes configuring everything related to 
 * [Commands](commands)
 
 # Debugging
-* [Debugging](debugging)
 * [Troubleshooting](troubleshooting)
